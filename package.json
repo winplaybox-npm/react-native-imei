@@ -1,6 +1,6 @@
 {
   "name": "rn-imei",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Get the IMEI in React Native (Android only; not available to regular apps on Android 10+)",
   "main": "imei.js",
   "repository": {
